@@ -1,1 +1,2 @@
-![Image of database schema for Animal-flickr](\\wsl$\Ubuntu-20.04\home\rhys\App Academy\Solo-react-proj\Preparation\database_schema.png)
+![Image of database schema for Animal-flickr](C:\Users\User\Documents\database_schema.PNG)
+
