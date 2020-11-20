@@ -1,1 +1,1 @@
-rthfhfh
+![Image of database schema for Animal-flickr]
