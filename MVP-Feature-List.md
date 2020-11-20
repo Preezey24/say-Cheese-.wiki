@@ -3,8 +3,8 @@
 * Sign up, sign in, log out 
    * Unique email, unique username
 * Only logged in users can use the website to it's full extent
-   * View photo preferences 
-   * Add photos to their own profile
+   * View a larger list of photos, including searching for particular photos 
+   * Add photos through their own profile to the website
 ### 3. Photos 
 * Add individual photos
 * View galleries of photos 
