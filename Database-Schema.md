@@ -1,2 +1,1 @@
-![Image of database schema for Animal-flickr](C:\Users\User\Documents\database_schema.PNG)
-
+![Image of database schema for Animal-flickr](https://github.com/Preezey24/solo-react-proj-/blob/master/miscellaneous/images/database_schema.png)
